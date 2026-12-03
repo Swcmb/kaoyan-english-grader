@@ -24,7 +24,7 @@ npx skills add https://gitee.com/ianwusb/kaoyan-english-grader.git \
 | 项目级 | `.qwen/skills/kaoyan-english-grader/` | `.agents/skills/kaoyan-english-grader/` |
 | 用户级 | `~/.qwen/skills/kaoyan-english-grader/` | `~/.agents/skills/kaoyan-english-grader/` |
 
-复制完整的 `skills/kaoyan-english-grader/` 目录；目录中只有一个自包含的 `SKILL.md`。
+复制完整的 kaoyan-english-grader 目录时只需其中的 SKILL.md；作文模板生成 Skill 目录还包含 references/2010-2026-question-index.md，应保留完整目录。
 
 ## 能力边界
 
@@ -36,7 +36,7 @@ npx skills add https://gitee.com/ianwusb/kaoyan-english-grader.git \
 
 ## 本项目 Skill
 
-本仓库只提供一个自包含的标准 Agent Skill，六类题型的完整评分规则全部内嵌于 `skills/kaoyan-english-grader/SKILL.md`。安装时导入 `skills/kaoyan-english-grader/` 目录即可；平台明确只接受单文件时，直接导入该目录中的 `SKILL.md`。该 Skill 不依赖额外的规则文件或运行时服务。
+本仓库提供两个独立的标准 Agent Skills：作文模板生成使用 skills/kaoyan-english-template-builder/，其中包含 SKILL.md 和 references/2010-2026-question-index.md；作文与翻译批改使用 skills/kaoyan-english-grader/，六类题型评分规则内嵌于其 SKILL.md。两个 Skill 可分别安装；模板生成 Skill 推荐保留完整目录，单文件导入时会缺少题目索引。
 
 ## 官方资料
 
