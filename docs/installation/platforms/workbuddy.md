@@ -6,7 +6,7 @@ This file is licensed under GPL-3.0-or-later. See ../../../LICENSE.
 
 # WorkBuddy 桌面端：安装与使用
 
-WorkBuddy 提供技能搜索、技能创建和本地技能包上传。本项目的六类题型完整评分规则均内嵌在一个 `SKILL.md` 文件中。
+本项目包含作文模板生成与作文/翻译批改两个独立 Skill；批改规则内嵌于批改 Skill 的 SKILL.md，模板生成 Skill 附带历年题目索引。
 
 ## 安装与使用
 
@@ -27,7 +27,7 @@ kaoyan-english-grader/
 4. 选择 ZIP 并等待解析完成。
 5. 在技能列表确认技能出现并启用。
 
-只接收单个文件时，使用[本项目完整 Skill 文件](../../../skills/kaoyan-english-grader/SKILL.md)。
+只接收单个文件时，可上传批改 Skill 的 SKILL.md；模板生成 Skill 还需保留 references 子目录，完整目录上传优先。
 
 ## 能力边界
 
@@ -39,7 +39,7 @@ kaoyan-english-grader/
 
 ## 本项目 Skill
 
-本仓库只提供一个自包含的标准 Agent Skill，六类题型的完整评分规则全部内嵌于 `skills/kaoyan-english-grader/SKILL.md`。安装时导入 `skills/kaoyan-english-grader/` 目录即可；平台明确只接受单文件时，直接导入该目录中的 `SKILL.md`。该 Skill 不依赖额外的规则文件或运行时服务。
+本仓库提供两个独立的标准 Agent Skills：作文模板生成使用 skills/kaoyan-english-template-builder/，其中包含 SKILL.md 和 references/2010-2026-question-index.md；作文与翻译批改使用 skills/kaoyan-english-grader/，六类题型评分规则内嵌于其 SKILL.md。两个 Skill 可分别安装；模板生成 Skill 推荐保留完整目录，单文件导入时会缺少题目索引。
 
 ## 官方资料
 
