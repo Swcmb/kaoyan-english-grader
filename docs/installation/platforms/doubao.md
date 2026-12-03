@@ -19,7 +19,7 @@ This file is licensed under GPL-3.0-or-later. See ../../../LICENSE.
 
 ### 导入本地 Skill
 
-若当前客户端提供本地导入入口，进入技能管理，选择导入或上传。上传包含唯一 `SKILL.md` 的 Skill 目录；若平台明确只接受单文件，则导入[本项目完整 Skill](../../../skills/kaoyan-english-grader/SKILL.md)。
+若当前客户端提供本地导入入口，进入技能管理，按需导入模板生成 Skill 的完整目录或批改 Skill 的文件夹；模板生成 Skill 需保留 references 子目录。平台明确只接受单文件时，可导入对应 SKILL.md，但模板生成 Skill 的历年索引不会随之安装。
 
 ### 开发者提交市场审核
 
@@ -35,7 +35,7 @@ This file is licensed under GPL-3.0-or-later. See ../../../LICENSE.
 
 ## 本项目 Skill
 
-本仓库只提供一个自包含的标准 Agent Skill，六类题型的完整评分规则全部内嵌于 `skills/kaoyan-english-grader/SKILL.md`。安装时导入 `skills/kaoyan-english-grader/` 目录即可；平台明确只接受单文件时，直接导入该目录中的 `SKILL.md`。该 Skill 不依赖额外的规则文件或运行时服务。
+本仓库提供两个独立的标准 Agent Skills：作文模板生成使用 skills/kaoyan-english-template-builder/，其中包含 SKILL.md 和 references/2010-2026-question-index.md；作文与翻译批改使用 skills/kaoyan-english-grader/，六类题型评分规则内嵌于其 SKILL.md。两个 Skill 可分别安装；模板生成 Skill 推荐保留完整目录，单文件导入时会缺少题目索引。
 
 ## 官方资料
 
