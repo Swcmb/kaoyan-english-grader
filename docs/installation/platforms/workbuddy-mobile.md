@@ -27,7 +27,7 @@ WorkBuddy 小程序提供 SkillHub 指令安装和对话内添加技能。手机
 
 ## 能力边界
 
-小程序附件面板支持添加文件和文档，但附件上传不等于技能安装。公开流程确认 SkillHub 指令安装和对话添加，尚未确认手机端支持导入任意标准 `SKILL.md` 文件夹或 ZIP。没有市场条目时，可在支持本地导入的桌面端安装本项目的自包含 Skill；文件位于 `skills/kaoyan-english-grader/SKILL.md`。
+没有市场条目时，可在支持本地导入的桌面端安装本项目相应 Skill：模板生成目录为 skills/kaoyan-english-template-builder/，批改主文件为 skills/kaoyan-english-grader/SKILL.md。模板生成目录需要保留 references 子目录。
 
 ## 验收
 
@@ -35,7 +35,7 @@ WorkBuddy 小程序提供 SkillHub 指令安装和对话内添加技能。手机
 
 ## 本项目 Skill
 
-本仓库只提供一个自包含的标准 Agent Skill，六类题型的完整评分规则全部内嵌于 `skills/kaoyan-english-grader/SKILL.md`。安装时导入 `skills/kaoyan-english-grader/` 目录即可；平台明确只接受单文件时，直接导入该目录中的 `SKILL.md`。该 Skill 不依赖额外的规则文件或运行时服务。
+本仓库提供两个独立的标准 Agent Skills：作文模板生成使用 skills/kaoyan-english-template-builder/，其中包含 SKILL.md 和 references/2010-2026-question-index.md；作文与翻译批改使用 skills/kaoyan-english-grader/，六类题型评分规则内嵌于其 SKILL.md。两个 Skill 可分别安装；模板生成 Skill 推荐保留完整目录，单文件导入时会缺少题目索引。
 
 ## 官方资料
 
