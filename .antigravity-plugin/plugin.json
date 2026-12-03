@@ -1,15 +1,16 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "kaoyan-english-grader",
-  "displayName": "考研英语批改",
-  "version": "1.1.0",
-  "description": "考研英语一/二翻译、大作文和小作文六类题型的模拟批改与学习反馈。",
+  "displayName": "考研英语写作与批改",
+  "version": "1.2.0",
+  "description": "生成考研英语一/二作文模板、范文与 PDF，并提供翻译和作文六类题型模拟批改。",
   "category": "Education",
   "keywords": [
     "kaoyan",
     "english",
     "translation",
     "essay",
+    "template",
     "grading",
     "education"
   ],
@@ -21,7 +22,8 @@
   "repository": "https://github.com/Swcmb/kaoyan-english-grader",
   "license": "GPL-3.0-or-later",
   "suggestedPrompts": [
-    "请批改我的考研英语一大作文，并检查图画寓意与论证是否切题。",
-    "请按考研英语二翻译规则逐句划分模拟采分点并评分。"
+    "根据上传的考研英语一小作文题目生成范文、可迁移模板和 A4 PDF。",
+    "根据上传的英语二大作文图表生成范文、趋势表达模块和替换词库。",
+    "批改我的考研英语一大作文，并检查图画解读与论证是否切题。"
   ]
 }

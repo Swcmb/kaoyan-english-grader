@@ -8,15 +8,16 @@ This file is licensed under GPL-3.0-or-later. See LICENSE.
 
 本文件是 Gemini CLI 及能够读取仓库指令的 Gemini 类 Agent 的入口。
 
-## Skill 使用规则
+## Skill 路由
 
-考研英语批改任务统一使用唯一的自包含 Skill：
+本仓库包含两个独立 Skill，按用户任务选择：
 
-- `@./skills/kaoyan-english-grader/SKILL.md`
+- 作文模板、范文、通用句型、替换词库、跨题验证、模板 PDF：使用 @./skills/kaoyan-english-template-builder/SKILL.md。
+- 已完成作文或翻译的评分、逐句批改、修订稿和复盘：使用 @./skills/kaoyan-english-grader/SKILL.md。
 
-处理英语一、英语二的翻译、大作文或小作文时，先识别考试与题型，再完整读取对应题型的评分规则。六类题型的全部评分规则均位于该文件中，不依赖额外引用目录。
+模板生成 Skill 需要保留并读取 skills/kaoyan-english-template-builder/references/2010-2026-question-index.md。只提供题目摘要时，输出必须标记“练习稿，待核原题”；原始题干、图片和图表优先。
 
-讲解语言使用中文；英文原句、修改句、例句和修改后的英文作文保留英文。所有分数均为练习模拟评价，不得表述为官方阅卷结果、官方评分细则或真实考试分数预测。
+批改 Skill 的评分规则独立执行，不得把模板生成规则误当成评分规则。所有分数均为练习模拟评价，不得表述为官方阅卷结果、官方评分细则或真实考试分数预测。
 
 ## 文档规范
 
@@ -29,6 +30,6 @@ This file is licensed under GPL-3.0-or-later. See LICENSE.
 
 先检查现状、目标路径和影响范围，再进行完成任务所需的最小修改。区分事实、假设、计划和已验证结果；涉及平台能力时优先查看当前官方资料。
 
-完成后检查相对链接、Markdown、命令和路径，执行对应测试并如实报告。未运行的检查标记为未执行。
+完成后检查相对链接、Markdown、命令、版本和路径，执行对应测试并如实报告。未运行的检查标记为未执行。
 
-除用户明确要求外，不修改 Skill 的评分规则内容。
+未经用户明确要求，不改变批改 Skill 的评分档位、分值与规则。模板生成规则应保持任务识别、数据准确、词数统计、跨题验证和真实 PDF 交付要求。

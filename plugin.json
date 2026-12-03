@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kaoyan-english-grader",
-  "version": "1.1.0",
-  "description": "跨平台考研英语 AI 批改 Skill：覆盖英语一、英语二翻译、大作文和小作文六类题型。",
+  "version": "1.2.0",
+  "description": "跨平台考研英语 AI Skill：生成英语一/二大小作文模板，并批改英语一/二翻译与作文六类题型。",
   "author": {
     "name": "Swcmb",
     "url": "https://github.com/Swcmb"
@@ -17,6 +17,7 @@
     "english",
     "translation",
     "essay",
+    "template-generation",
     "grading",
     "education",
     "agent-skills"
@@ -24,9 +25,9 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "考研英语批改",
-        "shortDescription": "考研英语一/二翻译与作文六种题型批改",
-        "longDescription": "按题型进行审题、模拟评分、逐句纠错、完整修改和针对性复盘。评分仅供练习参考。",
+        "displayName": "考研英语写作与批改",
+        "shortDescription": "生成英语一/二作文模板，批改六类主观题",
+        "longDescription": "包含独立的作文模板生成 Skill 和作文/翻译批改 Skill。生成范文、可迁移模板、替换词库、跨题验证与 PDF；并提供六类题型的模拟评分和逐句反馈。",
         "developerName": "Swcmb",
         "category": "Education",
         "capabilities": [
@@ -34,8 +35,9 @@
         ],
         "websiteURL": "https://github.com/Swcmb/kaoyan-english-grader",
         "defaultPrompt": [
-          "批改我的考研英语一大作文，检查图画寓意与论证是否切题。",
-          "批改我的考研英语二翻译，逐意群划分模拟采分点。"
+          "根据我上传的考研英语一小作文题目生成范文、通用模板和 PDF。",
+          "根据我上传的英语二大作文图表生成范文、数据表达模块和模板 PDF。",
+          "批改我的考研英语一大作文，检查图画解读与论证是否切题。"
         ]
       }
     }

@@ -1,6 +1,6 @@
 {
   "name": "kaoyan-english-grader",
-  "version": "1.1.0",
-  "description": "考研英语一/二翻译、大作文和小作文六类题型模拟批改。",
+  "version": "1.2.0",
+  "description": "考研英语一/二作文模板生成，以及翻译、大作文、小作文六类题型模拟批改。",
   "contextFileName": "GEMINI.md"
 }

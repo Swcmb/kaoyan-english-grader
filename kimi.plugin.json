@@ -1,7 +1,7 @@
 {
   "name": "kaoyan-english-grader",
-  "version": "1.1.0",
-  "description": "考研英语一/二翻译、大作文和小作文六类题型模拟批改、逐句反馈与学习复盘。",
+  "version": "1.2.0",
+  "description": "生成考研英语一/二大小作文范文、通用模板、替换词库与 PDF，并提供六类题型模拟批改、逐句反馈和学习复盘。",
   "author": {
     "name": "Swcmb",
     "url": "https://github.com/Swcmb"
@@ -13,13 +13,14 @@
     "english",
     "translation",
     "essay",
+    "template",
     "grading"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "考研英语批改",
-    "shortDescription": "考研英语一/二翻译与作文批改",
-    "longDescription": "覆盖英语一和英语二翻译、大作文、小作文六种题型，提供模拟评分、逐句修改和学习复盘。",
+    "displayName": "考研英语写作与批改",
+    "shortDescription": "作文模板生成与六类题型批改",
+    "longDescription": "包含作文模板生成 Skill 和作文/翻译批改 Skill。支持英语一、英语二大小作文模板、替换词库、跨题验证、PDF 以及六类题型的模拟批改。",
     "developerName": "Swcmb",
     "websiteURL": "https://github.com/Swcmb/kaoyan-english-grader"
   }

@@ -6,17 +6,19 @@ This file is licensed under GPL-3.0-or-later. See ../LICENSE.
 
 # 文档中心
 
-按任务查找 Skill、安装方法、平台说明、内容写作规范和发布流程。
+按任务查找模板生成、作文/翻译批改、安装、平台说明和发布流程。
 
-## Skill
+## Skills
 
-- [完整 Skill 文件](../skills/kaoyan-english-grader/SKILL.md)：唯一的自包含 Agent Skill，内含英语一、英语二六类主观题的全部评分规则。
-- [Agent 安装与验收协议](../INSTALL.md)：识别平台能力、选择安装方式、执行安装并验证真实调用。
+- [作文模板生成 Skill](../skills/kaoyan-english-template-builder/SKILL.md)：英语一/二大小作文范文、通用模板、替换词库、跨题验证和 PDF。
+- [2010–2026 大小作文题目索引](../skills/kaoyan-english-template-builder/references/2010-2026-question-index.md)：按年份、考试、题型和主题检索；不替代原始题面。
+- [作文与翻译批改 Skill](../skills/kaoyan-english-grader/SKILL.md)：英语一/二翻译、大作文、小作文六类题型模拟批改。
 
 ## 安装指南
 
+- [Agent 安装与验收协议](../INSTALL.md)：两个 Skill 的安装对象、依赖和验证步骤。
 - [安装与平台能力总览](installation/README.md)：区分技能市场、应用内创建、标准 Skill 导入和远程 Agent。
-- [Skills CLI](installation/skills-cli.md)：从 Git 仓库或本地目录安装 Skill。
+- [Skills CLI](installation/skills-cli.md)：从 Git 仓库或本地目录安装。
 - [手机端使用渠道](installation/mobile-apps.md)：手机端市场、应用内创建和远程主机连接。
 - [各平台指南](installation/platforms/)：按 Agent、IDE、桌面端和手机产品查找安装步骤。
 
