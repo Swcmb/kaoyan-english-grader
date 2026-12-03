@@ -25,7 +25,7 @@ npx skills add https://gitee.com/ianwusb/kaoyan-english-grader.git \
 | 用户级 | `~/.claude/skills/kaoyan-english-grader/` |
 | Windows 用户级 | `%USERPROFILE%/.claude/skills/kaoyan-english-grader/` |
 
-将 `skills/kaoyan-english-grader/` 目录完整放入目标路径。该目录只包含完整的 `SKILL.md` 文件。
+批改 Skill 目录仅包含完整的 SKILL.md；模板生成 Skill 目录还包含 references/2010-2026-question-index.md，安装时需保留该子目录。
 
 ## 安装边界
 
@@ -37,7 +37,7 @@ Claude Code 本地目录和 Claude 网页版自定义 Skill 上传由不同界�
 
 ## 本项目 Skill
 
-本仓库只提供一个自包含的标准 Agent Skill，六类题型的完整评分规则全部内嵌于 `skills/kaoyan-english-grader/SKILL.md`，不依赖额外的规则文件或运行时服务。目录安装时导入 `skills/kaoyan-english-grader/`；平台明确只接受单文件时，导入该目录中的 `SKILL.md`。
+本仓库提供两个独立的标准 Agent Skills：作文模板生成使用 skills/kaoyan-english-template-builder/，其中包含 SKILL.md 和 references/2010-2026-question-index.md；作文与翻译批改使用 skills/kaoyan-english-grader/，六类题型评分规则内嵌于其 SKILL.md。两个 Skill 可分别安装；模板生成 Skill 推荐保留完整目录，单文件导入时会缺少题目索引。
 
 ## 官方资料
 
