@@ -6,7 +6,7 @@ This file is licensed under GPL-3.0-or-later. See ../../../LICENSE.
 
 # OpenCode：安装与使用
 
-OpenCode 原生发现 Agent Skills。每个技能使用独立目录，目录根部包含 `SKILL.md`。本项目的六类题型评分规则全部内嵌在该文件中。
+作文与翻译批改规则内嵌在 kaoyan-english-grader 的 SKILL.md 中；作文模板生成由独立的 kaoyan-english-template-builder Skill 提供，并附带历年题目索引。
 
 ## 安装与使用
 
@@ -36,7 +36,7 @@ OpenCode 按需加载技能。本项目的 `SKILL.md` 自包含，不需要加�
 
 ## 本项目 Skill
 
-本仓库只提供一个自包含的标准 Agent Skill，六类题型的完整评分规则全部内嵌于 `skills/kaoyan-english-grader/SKILL.md`。安装时导入 `skills/kaoyan-english-grader/` 目录即可；平台明确只接受单文件时，直接导入该目录中的 `SKILL.md`。该 Skill 不依赖额外的规则文件或运行时服务。
+本仓库提供两个独立的标准 Agent Skills：作文模板生成使用 skills/kaoyan-english-template-builder/，其中包含 SKILL.md 和 references/2010-2026-question-index.md；作文与翻译批改使用 skills/kaoyan-english-grader/，六类题型评分规则内嵌于其 SKILL.md。两个 Skill 可分别安装；模板生成 Skill 推荐保留完整目录，单文件导入时会缺少题目索引。
 
 ## 官方资料
 
